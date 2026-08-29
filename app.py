@@ -17,7 +17,7 @@ cluster = MongoClient(connection_string)
 database = cluster["mydatabase"]
 collection = database["notes"]
 
-
+#changed info
 @app.route("/", methods = ["GET","POST"])
 def index():
     if request.method == "GET":
